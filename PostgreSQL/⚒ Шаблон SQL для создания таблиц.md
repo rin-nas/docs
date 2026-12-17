@@ -370,3 +370,6 @@ DROP TRIGGER IF EXISTS {table}_update_check ON {table};
 DROP FUNCTION IF EXISTS {table}_update_check();
 ```
 
+## TODO
+
+1. В справочниках для названий вместо типа `text` лучше `использовать `citext`, тогда ограничение уникальности будет регистронезависимым и `lower(name)` писать не придётся.
